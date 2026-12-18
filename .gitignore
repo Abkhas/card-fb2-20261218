@@ -1,0 +1,7 @@
+best-card-game-20261218-0000-kit/
+kit.tar.gz
+out/
+tools/shots-raw/
+tools/chrome-playtest/
+tools/*.log
+tools/*.bak.js
