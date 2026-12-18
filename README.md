@@ -1,8 +1,8 @@
 # THE GILDED AVIARY
 
-[![License](https://img.shields.io/github/license/Abkhas/card-fb2-20261218)](https://github.com/Abkhas/card-fb2-20261218/blob/main/LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/Abkhas/card-fb2-20261218)](https://github.com/Abkhas/card-fb2-20261218/commits/main)
-[![Repo size](https://img.shields.io/github/repo-size/Abkhas/card-fb2-20261218)](https://github.com/Abkhas/card-fb2-20261218)
+[![make.fun best card game](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![Live rank](https://make.fun/badge/best-card-game-20261218-0000/Abkhas/card-fb2-20261218/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![Live reward](https://make.fun/badge/best-card-game-20261218-0000/Abkhas/card-fb2-20261218/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
 
 A complete browser card duel against twelve named rivals. Every card has two ends: the live end is upright and gold-framed, the dead end is printed upside down below it. Flip a card to make its other end live and break the rival's NEXT bait. Chain cards by suit or close value, trigger TWIN resonance, and race the shared Bell before it reaches zero.
 
